@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "finwise": {
+      "type": "http",
+      "url": "https://api.finwiseapp.io/mcp",
+      "note": "Official hosted FinWise MCP server. Uses browser-based OAuth on first connection; no API key or local helper is required."
+    }
+  }
+}

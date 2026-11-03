@@ -1,0 +1,17 @@
+{
+  "name": "finwise",
+  "version": "1.0.0",
+  "description": "Ask about your spending, budgets and net worth across your linked bank accounts, and update them in FinWise through its hosted MCP server. Sign in with your FinWise account; no API key needed.",
+  "author": {
+    "name": "FinWiseApp, Corp.",
+    "url": "https://finwiseapp.io"
+  },
+  "repository": "https://github.com/FinWiseApp/finwise-plugin",
+  "homepage": "https://finwiseapp.io/mcp",
+  "license": "MIT",
+  "keywords": [
+    "finwise",
+    "finwise budget",
+    "finwiseapp"
+  ]
+}
