@@ -1,6 +1,7 @@
 {
   "mcpServers": {
     "finwise": {
+      "type": "http",
       "url": "https://api.finwiseapp.io/mcp"
     }
   }
